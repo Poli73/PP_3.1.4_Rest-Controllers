@@ -1,9 +1,9 @@
-package com.boot.bootSecurity.controllers;
+package com.boot.bootSecurity.controllers.rest;
 
 import com.boot.bootSecurity.dto.UserResponseDto;
 import com.boot.bootSecurity.model.User;
 
-import com.boot.bootSecurity.model.UserDto;
+import com.boot.bootSecurity.dto.UserDto;
 import com.boot.bootSecurity.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 

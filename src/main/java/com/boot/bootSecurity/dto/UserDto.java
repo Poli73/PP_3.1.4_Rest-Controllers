@@ -1,4 +1,4 @@
-package com.boot.bootSecurity.model;
+package com.boot.bootSecurity.dto;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotEmpty;

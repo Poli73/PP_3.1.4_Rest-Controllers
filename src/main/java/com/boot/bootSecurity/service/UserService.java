@@ -4,7 +4,7 @@ package com.boot.bootSecurity.service;
 import com.boot.bootSecurity.dto.UserResponseDto;
 import com.boot.bootSecurity.model.Role;
 import com.boot.bootSecurity.model.User;
-import com.boot.bootSecurity.model.UserDto;
+import com.boot.bootSecurity.dto.UserDto;
 import com.boot.bootSecurity.repositories.RoleRepository;
 import com.boot.bootSecurity.repositories.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;

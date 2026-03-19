@@ -1,4 +1,4 @@
-package com.boot.bootSecurity.controllers;
+package com.boot.bootSecurity.controllers.rest;
 
 import com.boot.bootSecurity.model.Role;
 import com.boot.bootSecurity.service.RoleService;
