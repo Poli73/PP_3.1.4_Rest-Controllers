@@ -18,7 +18,7 @@ document.getElementById('loginForm').addEventListener('submit', function (e) {
                     loadUsers();
                     loadRoles();
                 } else {
-                    loadUserInfo(); // отдельная функция для обычного пользователя
+                    loadUserInfo();
                 }
             } else {
                 alert('Ошибка логина');
@@ -62,13 +62,13 @@ function loadRoles() {
             editContainer.innerHTML = '';
 
             roles.forEach(role => {
-                // CREATE
+
                 createContainer.innerHTML += `
                     <label>
                         <input type="checkbox" name="roles" value="${role.id}"> ${role.name}
                     </label><br>
                 `;
-                // EDIT
+
                 editContainer.innerHTML += `
                     <label>
                         <input type="checkbox" value="${role.id}" data-name="${role.name}"> ${role.name}

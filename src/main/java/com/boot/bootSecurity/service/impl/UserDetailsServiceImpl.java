@@ -1,4 +1,4 @@
-package com.boot.bootSecurity.service;
+package com.boot.bootSecurity.service.impl;
 
 import com.boot.bootSecurity.model.User;
 import com.boot.bootSecurity.repositories.UserRepository;

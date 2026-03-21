@@ -2,6 +2,7 @@ package com.boot.bootSecurity.dto;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotEmpty;
+import jakarta.validation.constraints.NotNull;
 
 
 import java.util.Set;
@@ -13,14 +14,13 @@ public class UserDto {
 
     @NotBlank
     private String username;
-    @NotBlank
+    @NotNull
     private Integer yearOfBirth;
 
     @NotBlank
     private String password;
 
     @NotEmpty
-
     private Set<String> roles;
 
     public Long getId() {
